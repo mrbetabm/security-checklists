@@ -6,6 +6,7 @@ Practical, defensive checklists by Uttam Kumar Adhikary, penetration tester.
 |---|---|
 | [Hacked WordPress Recovery](hacked-wordpress-recovery.md) | Site owners and agencies with a compromised site |
 | [WordPress Hardening](wordpress-hardening.md) | Keeping a healthy site from being hacked |
+| [Web App Pre-Launch Security](web-app-prelaunch-security.md) | Founders and developers about to ship |
 
 More guides are added over time.
 
