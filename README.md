@@ -8,6 +8,7 @@ Practical, defensive checklists by Uttam Kumar Adhikary, penetration tester.
 | [WordPress Hardening](wordpress-hardening.md) | Keeping a healthy site from being hacked |
 | [Web App Pre-Launch Security](web-app-prelaunch-security.md) | Founders and developers about to ship |
 | [API Access Control (IDOR) Testing](api-access-control-idor.md) | Developers and testers of multi-user APIs |
+| [Active Directory Hardening](active-directory-hardening.md) | IT teams and domain administrators |
 
 More guides are added over time.
 
