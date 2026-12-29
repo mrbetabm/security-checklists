@@ -47,3 +47,6 @@ For businesses that still depend on a Visual FoxPro application. Microsoft ended
 ## Need help?
 
 Visual FoxPro bug fixing and maintenance: https://bugpentest.com | https://www.fiverr.com/adhikary2019 | https://www.upwork.com/freelancers/~01fa1215fafe8fd56b
+
+
+Lost the source code? Visual FoxPro source code recovery: https://bugpentest.com/foxpro-reconstruction/
