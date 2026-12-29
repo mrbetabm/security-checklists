@@ -1,2 +1,11 @@
-# security-checklists
-Practical security checklists: hacked WordPress recovery, web app and API testing, Active Directory hardening
+# Security Checklists
+
+Practical, defensive checklists by Uttam Kumar Adhikary, penetration tester.
+
+| Guide | For |
+|---|---|
+| [Hacked WordPress Recovery](hacked-wordpress-recovery.md) | Site owners and agencies |
+
+More guides are added over time.
+
+Need help? https://bugpentest.com | https://www.fiverr.com/adhikary2019 | https://www.upwork.com/freelancers/~01fa1215fafe8fd56b
