@@ -4,7 +4,8 @@ Practical, defensive checklists by Uttam Kumar Adhikary, penetration tester.
 
 | Guide | For |
 |---|---|
-| [Hacked WordPress Recovery](hacked-wordpress-recovery.md) | Site owners and agencies |
+| [Hacked WordPress Recovery](hacked-wordpress-recovery.md) | Site owners and agencies with a compromised site |
+| [WordPress Hardening](wordpress-hardening.md) | Keeping a healthy site from being hacked |
 
 More guides are added over time.
 
