@@ -10,6 +10,7 @@ Practical, defensive checklists by Uttam Kumar Adhikary, penetration tester.
 | [API Access Control (IDOR) Testing](api-access-control-idor.md) | Developers and testers of multi-user APIs |
 | [Active Directory Hardening](active-directory-hardening.md) | IT teams and domain administrators |
 | [AI / LLM App Security](ai-llm-app-security.md) | Teams building chatbots, RAG search and AI agents |
+| [Backup and Incident Response](backup-and-incident-response.md) | Small businesses and website owners |
 
 More guides are added over time.
 
