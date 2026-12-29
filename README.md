@@ -11,6 +11,7 @@ Practical, defensive checklists by Uttam Kumar Adhikary, penetration tester.
 | [Active Directory Hardening](active-directory-hardening.md) | IT teams and domain administrators |
 | [AI / LLM App Security](ai-llm-app-security.md) | Teams building chatbots, RAG search and AI agents |
 | [Backup and Incident Response](backup-and-incident-response.md) | Small businesses and website owners |
+| [Visual FoxPro Maintenance](visual-foxpro-maintenance.md) | Businesses still running FoxPro applications |
 
 More guides are added over time.
 
