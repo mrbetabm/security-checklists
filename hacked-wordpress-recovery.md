@@ -32,6 +32,8 @@ For site owners and agencies. Work only on sites you own or are authorised to ma
 
 ☐ Change all passwords (WordPress, hosting, FTP, database) and reset the security salts
 
+☐ Revoke all Application Passwords on every account, then recreate only the ones still needed (they are separate from the login password)
+
 ☐ Turn on two-factor login and limit login attempts
 
 ☐ Update everything and disable file editing in the dashboard
